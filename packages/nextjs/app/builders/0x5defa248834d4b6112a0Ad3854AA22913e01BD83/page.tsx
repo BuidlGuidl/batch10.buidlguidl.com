@@ -17,7 +17,7 @@ const MichaelNwachukwuProfile: NextPage = () => {
         <p className="text-lg font-medium">Fullstack Engineer | Smart contract Developer | Technical Writer</p>
         <p className="text-center">
           With a background in Architecture, I’ve transitioned into developing web applications while also working as a
-          technical writer. Currently, I’m deepening my expertise in web3 through the Speed Run Ethereum BuidlGuidl
+          technical writer. Currently, I’m deepening my expertise in web3 through the Speedrun Ethereum BuidlGuidl
           program, collaborating with talented developers to build innovative projects and continuously learning
           throughout the process.
         </p>
